@@ -1,4 +1,4 @@
-Introduction to Maya: 3D Low-Poly Modeling
+### Introduction to Maya: 3D Low-Poly Modeling
 
 **Lesson Plan:**
 (approx. ~128 minutes) 
@@ -6,6 +6,7 @@ Introduction to Maya: 3D Low-Poly Modeling
 **INTRODUCTION**
 * My past projects  and what I’m currently working on 
 * Brief explanation on what low-poly is / provide examples
+* [**EXAMPLE PROJECT**](http://q_dork.itch.io/homework-3-treasure-hunt)
 
 **MODELING** (Introduction to Maya): Learn to model a low-poly player avatar and export it into the Unity template game
 * Basic maya interface & layout (3 min) 
