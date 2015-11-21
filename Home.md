@@ -28,8 +28,8 @@ Introduction to Maya: 3D Low-Poly Modeling
 * Possible models: rocks, islands, palm trees, etc. (20 min)
 
 **BUILDING AND UPLOADING GAME TO ITCH.IO**
-http://itch.io/ (20 min) 
-Kids can upload their projects to itch.io and share it with friends & family 
+* http://itch.io/ (20 min) 
+* Upload your project to itch.io and share it with friends & family 
 
 **GOALS**
 * Learn how to make simple low-poly models in maya
