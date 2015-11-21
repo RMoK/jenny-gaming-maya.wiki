@@ -4,28 +4,28 @@ Introduction to Maya: 3D Low-Poly Modeling
 (approx. ~128 minutes) 
 
 **INTRODUCTION**
-My past projects  and what I’m currently working on 
-Brief explanation on what low-poly is / provide examples
+* My past projects  and what I’m currently working on 
+* Brief explanation on what low-poly is / provide examples
 
 **MODELING** (Introduction to Maya): Learn to model a low-poly player avatar and export it into the Unity template game
-1. Basic maya interface & layout (3 min) 
-2. Mouse to toggle / adjust view (3 min) 
-3. W, E, R keys (Move, Rotate, Scale) (10 min) 
-4. Polygons (basic shapes like cubes, spheres, cylinders, etc.) (5 min) 
-5. Object mode & Face mode (3 min) 
-6.Multi-cut tool (10 min) 
-7. Extrude tool (10 min) 
-8. Combine function (2 min) 
-9. Lambert shading (10 min) 
-10. Freeze Transformations & Delete all by type (history) (2 min) 
-11. Exporting using game exporter as an .FBX file (5 min) 
+* Basic maya interface & layout (3 min) 
+* Mouse to toggle / adjust view (3 min) 
+* W, E, R keys (Move, Rotate, Scale) (10 min) 
+* Polygons (basic shapes like cubes, spheres, cylinders, etc.) (5 min) 
+* Object mode & Face mode (3 min) 
+* Multi-cut tool (10 min) 
+* Extrude tool (10 min) 
+* Combine function (2 min) 
+* Lambert shading (10 min) 
+* Freeze Transformations & Delete all by type (history) (2 min) 
+* Exporting using game exporter as an .FBX file (5 min) 
 
 **CUSTOMIZING TEMPLATE GAME** (Unity, no code necessary, only if there’s time) 
-1. Replace basic unity model with custom maya model (10 min) 
-2. Make unity scene look nicer by adjusting lighting / tweaking materials (15 min) 
+* Replace basic unity model with custom maya model (10 min) 
+* Make unity scene look nicer by adjusting lighting / tweaking materials (15 min) 
 
 **MORE MODELING** (practice getting workflow between Maya and Unity down) 
-1. Possible models: rocks, islands, palm trees, etc. (20 min)
+* Possible models: rocks, islands, palm trees, etc. (20 min)
 
 **BUILDING AND UPLOADING GAME TO ITCH.IO**
 http://itch.io/ (20 min) 
