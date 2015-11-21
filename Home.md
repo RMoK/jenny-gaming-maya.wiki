@@ -1,6 +1,8 @@
 ### Introduction to Maya: 3D Low-Poly Modeling
 
 
+### https://github.com/rmok/jenny-gaming-maya/wiki
+
 WIFI: nyuguest
 USERNAME: guest1
 PASSWORD: ichaysiq
