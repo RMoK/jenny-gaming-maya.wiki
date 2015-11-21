@@ -1,5 +1,11 @@
 ### Introduction to Maya: 3D Low-Poly Modeling
 
+
+WIFI: nyuguest
+USERNAME: guest1
+PASSWORD: ichaysiq
+
+
 **Lesson Plan:**
 (approx. ~128 minutes) 
 
