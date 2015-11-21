@@ -44,5 +44,5 @@ Kids can upload their projects to itch.io and share it with friends & family
 * Mouse
 
 **SOFTWARE**
-*Maya 2016 
-*Unity 5 
+* Maya 2016 
+* Unity 5 
